@@ -30,7 +30,7 @@
      apart. Falls back to the palette value if the variable is missing. */
   const ACCENT_RGB = (function () {
     const raw = (getComputedStyle(document.documentElement).getPropertyValue('--g') || '').trim();
-    const hex = raw.charAt(0) === '#' ? raw.slice(1) : '71ff00';
+    const hex = raw.charAt(0) === '#' ? raw.slice(1) : '8cff1a';
     const full = hex.length === 3 ? hex.replace(/./g, c => c + c) : hex;
     return (full.slice(0, 6).match(/../g) || ['71', 'ff', '00'])
       .map(p => parseInt(p, 16)).join(',');
